@@ -2,3 +2,4 @@ Log message should be colorful in order to filter out the necessary info from bo
 In Eclipse first go to the Help tab find Eclipse Marketplace type ... you guessed it ANSI escape console.
 Install it. restart the IDE and ta daaa.
 You will find the formatting and color configuration more in [here](https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-logging.html)
+[More](http://www.logicbig.com/tutorials/spring-framework/spring-boot/logging-console-pattern/)
