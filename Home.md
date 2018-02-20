@@ -1,4 +1,4 @@
-Welcome to the MeetingMinutes wiki!1. 
+Welcome to the MeetingMinutes wiki!
 
 ***
 
